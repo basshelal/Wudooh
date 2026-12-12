@@ -32,3 +32,9 @@ Read more about the Wudooh project including
 and [FAQs](https://github.com/basshelal/Wudooh/wiki/FAQ)
 in [the project's GitHub wiki](https://github.com/basshelal/Wudooh/wiki).
 
+
+## Manifest V3 build for Chrome
+
+To try Wudooh Renewed on Chrome 120 or later, open `chrome://extensions`, enable Developer mode, select **Load unpacked**, and choose `mv3/extension`. Refresh any open pages where you want the extension to run.
+
+See [the Manifest V3 README](mv3/README.md) for supported features, tests, and packaging.

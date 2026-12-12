@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wudooh Renewed</title><link rel="stylesheet" href="popup.css"><script src="settings.js" defer></script><script src="popup.js" defer></script></head>
+<body>
+<header><div class="wordmark" lang="fa">وضوح<span>RENEWED</span></div><label class="toggle"><input id="enabled" type="checkbox" aria-label="Enable Wudooh"><span>Enabled</span></label></header>
+<main>
+<h1>A little more clarity.</h1><p class="intro">Comfortable reading for Arabic, Persian & Urdu.</p>
+<section class="preview" aria-label="Reading preview"><span class="eyebrow">YOUR READING PREVIEW</span><p id="sample" dir="rtl" lang="fa">خواندن، روشن و روان<br><span lang="ar">وضوحٌ يجعل القراءة أجمل</span></p><span class="caption">Your words. A clearer view.</span></section>
+<div class="scope"><label for="scope">Apply changes to</label><select id="scope"><option value="global">All websites</option><option value="site">This website only</option></select><p id="siteName"></p></div>
+<label class="field" for="font">Reading font<select id="font"><option value="Vazirmatn">Vazirmatn · وزیرمتن</option><option value="Amiri">Amiri · أميري</option><option value="NotoNaskhArabic">Noto Naskh Arabic</option><option value="NotoNastaliqUrdu">Noto Nastaliq Urdu</option><option value="NotoSansArabic">Noto Sans Arabic</option><option value="NotoKufiArabic">Noto Kufi Arabic</option><option value="ScheherazadeNew">Scheherazade New</option><option value="Lateef">Lateef</option><option value="MarkaziText">Markazi Text</option><option value="Cairo">Cairo</option><option value="Tajawal">Tajawal</option><option value="Custom">Installed font…</option><option value="Original">Website’s original font</option><option value="system-ui">System font</option><option value="serif">Serif</option></select></label>
+<label class="field" id="customFontField" for="customFont" hidden>Installed font name<input id="customFont" type="text" maxlength="80" placeholder="For example: Tahoma"><small>Use a font already installed on this computer.</small></label>
+<label class="field" for="size"><span>Text size <output id="sizeValue"></output></span><input id="size" type="range" min="90" max="250" step="5"></label>
+<label class="field" for="lineHeight"><span>Line spacing <output id="lineHeightValue"></output></span><input id="lineHeight" type="range" min="100" max="300" step="5"></label>
+<div class="actions"><button id="siteToggle">Pause on this site</button><button id="reset">Reset</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+<details><summary>How it works & privacy</summary><p>Wudooh styles elements containing Arabic-script text. Mixed text in the same element may share the style. Editors and code are left alone. Chrome pages, the Web Store, PDFs and canvas text cannot be changed.</p><p>Processing and settings stay on this device. No analytics, accounts or remote font requests.</p><p>Independent continuation of Wudooh by Bassam Helal. MIT licensed.</p></details>
+</main><footer>OFFLINE FONTS <span>·</span> ON-DEVICE ONLY</footer>
+</body></html>
