@@ -1,0 +1,1 @@
+{"name":"wudooh-renewed","version":"4.0.1","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs","test:browser":"node tests/browser.mjs","package":"powershell -NoProfile -File scripts/package.ps1"},"devDependencies":{"playwright":"1.60.0"}}
